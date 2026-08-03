@@ -1,0 +1,37 @@
+.main {
+    padding: 16px;
+}
+.title {
+    text-align: left;
+    font-weight: bold;
+}
+.line {
+    text-align: left;
+    display: flex;
+    margin-bottom: 6px;
+}
+.label {
+    width: 125px;
+    display: inline-block;
+}
+.button {
+    text-align: right;
+}
+.button_reset {
+    border: 1px;
+    padding: 6px 12px 6px 12px;
+    border-radius: 4px;
+    margin-right: 6px;
+    background: darkgray;
+}
+.button_submit {
+    border: 0;
+    padding: 6px 12px 6px 12px;
+    border-radius: 4px;
+    background-color: blue;
+    color: white;
+}
+
+.d-flex {
+    display: flex
+}
